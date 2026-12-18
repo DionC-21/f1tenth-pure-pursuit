@@ -5,7 +5,7 @@ import numpy as np
 
 TIMESTEP = 0.01      # seconds of simulated time per step
 WHEELBASE = 0.33     # metres between front and rear axles
-LOOKAHEAD = 1.0      # metres ahead on the path to aim for
+LOOKAHEAD = 1.0     # metres ahead on the path to aim for
 SPEED_GAIN = 0.6     
 MAX_STEER = 0.4 
 
