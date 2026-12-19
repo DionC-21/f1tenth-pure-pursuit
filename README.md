@@ -4,6 +4,13 @@ Two controllers that drive a simulated 1/10-scale race car around the Spielberg
 track, with measurements comparing them.
 
 ![One lap with pure pursuit](results/lap.gif)
+
+ **A low-pass filter fixed the twitching, and showed what D is for.** Smoothing
+the wall distance (alpha = 0.2) cut steering jitter about five times at the
+same lap time. With the filter, KD no longer hurt, but it did not make the car
+faster either. D only paid off with a heavy filter (alpha = 0.05): the lag it
+added slowed the lap to 116 s with no D, and KD = 0.1 brought it back to 89 s.
+
 ![Steering with and without the filter](results/filter_steering.png)
 
 ## What is here
@@ -13,6 +20,9 @@ track, with measurements comparing them.
   steers to hold it at 1 m.
 - **Pure pursuit** (`src/pure_pursuit.py`): follows the track's raceline by
   steering along the arc to a point a fixed lookahead distance ahead.
+
+  **Filter experiment** (`src/filter_experiment.py`): lap time and steering
+  jitter for three filter strengths at three values of KD.
 - **Experiment** (`src/experiment.py`): cross-track error at three lookaheads.
 
 ## Results
