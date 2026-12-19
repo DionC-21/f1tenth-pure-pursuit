@@ -4,6 +4,7 @@ Two controllers that drive a simulated 1/10-scale race car around the Spielberg
 track, with measurements comparing them.
 
 ![One lap with pure pursuit](results/lap.gif)
+![Steering with and without the filter](results/filter_steering.png)
 
 ## What is here
 
